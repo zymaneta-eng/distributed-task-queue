@@ -1,9 +1,9 @@
 # Screenshots
 
-### підсумок тестів
+### Automated Test Suite Summary (`python -m pytest -q`)
 
-![підсумок тестів](01_tests.png)
+![Automated pytest suite execution showing 30 passed tests in 7.28s](01_tests.png)
 
-### довідка CLI
+### CLI Help & Management Subcommands (`python -m distributed_task_queue.cli --help`)
 
-![довідка CLI](04_cli_1.png)
+![Typer/Rich CLI help output listing worker, status, metrics, simulate, and dlq commands](04_cli_1.png)
